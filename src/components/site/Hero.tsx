@@ -25,13 +25,13 @@ export function Hero() {
             empresas que precisam vender, treinar e comunicar melhor
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted-foreground leading-relaxed">
-            Produção de vídeos institucionais, vídeos de treinamento, integração,
-            depoimentos, eventos corporativos e conteúdos para comunicação
-            empresarial.
+            O vídeo mais bonito nem sempre é o que fecha contrato. A diferença
+            está nos primeiros 10 segundos: é ali que o seu cliente decide se
+            confia na sua empresa ou volta para o concorrente.
           </p>
           <p className="mt-4 max-w-xl text-sm text-muted-foreground">
-            Produção audiovisual para empresas · Atendimento em São Paulo · Vídeos
-            institucionais, treinamentos, eventos e depoimentos
+            Roteiro com gancho, história e chamada para ação · Institucionais,
+            treinamentos, eventos e depoimentos · Nota 4,9 em 145 avaliações no Google
           </p>
           <div className="mt-10 flex flex-wrap gap-3">
             <WhatsAppLink
@@ -48,13 +48,6 @@ export function Hero() {
             >
               Ver tipos de vídeo
             </a>
-            <WhatsAppLink
-              location="hero_planejar"
-              message="Olá, quero planejar um vídeo corporativo para minha empresa."
-              className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-6 py-3 text-sm font-medium hover:bg-surface transition"
-            >
-              Planejar meu vídeo corporativo
-            </WhatsAppLink>
           </div>
         </div>
 

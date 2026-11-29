@@ -1,0 +1,1007 @@
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+                                   PSICOLOGIA VIRAL
+                                  MANUAL DE EXECUÇÃO
+      Material enxuto para uma IA executar a lógica de criação: hooks, gatilhos, combinação estratégica e estrutura de
+                                                           roteiro.
+
+
+    COMO A IA DEVE PENSAR
+    Entrada: tema + nicho + público + objetivo + posicionamento.
+    Saída: um roteiro curto com hook, desenvolvimento, virada e CTA.
+    Princípio: gatilhos são lentes para decidir como apresentar uma ideia; não são fórmulas mágicas.
+
+    LÓGICA DE CRIAÇÃO
+    1. Encontrar o ângulo — Procure a crença, dúvida, desejo, erro, contraste, risco ou mecanismo mais interessante escondido
+    no tema.
+
+    2. Abrir uma lacuna — O hook deve criar uma pergunta mental que a pessoa queira responder. Não entregue toda a
+    conclusão na primeira frase.
+
+    3. Escolher gatilhos — Combine 2 ou 3 gatilhos quando houver compatibilidade. Um pode gerar atenção, outro tensão e
+    outro desejo/ação.
+
+    4. Personalizar — Troque contexto, promessa e linguagem para o nicho e o público. Hooks genéricos são apenas
+    matéria-prima.
+
+    5. Sustentar a promessa — O desenvolvimento precisa responder ao hook. Curiosidade sem entrega vira clickbait.
+
+    6. Criar a virada — Inclua um insight, contraste ou explicação que mude a forma como a pessoa enxerga o tema.
+
+    7. Levar à ação — Use um CTA coerente com o objetivo. Primeiro valor; depois ação.
+
+    REGRAS DOS HOOKS
+    • Curto e compreensível em poucos segundos.
+    • Específico sempre que possível.
+    • Natural na fala; não parecer anúncio.
+    • Criar tensão sem mentir ou exagerar.
+    • O hook deve ser sustentado pelo conteúdo.
+    • Preferir mecanismos concretos a frases vazias.
+    • Adaptar ao contexto em vez de copiar literalmente.
+
+    COMBINAÇÕES ESTRATÉGICAS
+        Objetivo                  Combinação possível                             Função
+
+        Parar o scroll            Curiosidade + Surpresa                          Criar lacuna + quebrar expectativa
+
+        Gerar tensão              Contraste + Perda                               Mostrar diferença + custo de ignorá-la
+
+        Construir autoridade      Autoridade + Mecanismo                          Experiência/evidência + explicar o porquê
+
+        Gerar identificação       Identidade + Diagnóstico                        A pessoa se reconhece + entende o problema
+
+        Gerar desejo              Desejo + Especificidade                         Transformação + detalhe concreto
+
+        Criar retenção            Curiosidade + História                          Pergunta mental + narrativa
+
+        Levar à prática           Explicação + Aplicação + Ação                   Entender + adaptar + próximo passo
+
+        Quebrar crença            Mito + Contraste + Explicação                   Questionar + comparar + provar/explicar
+
+
+
+
+                                                      Psicologia Viral — Manual de Execução | 1
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+    49 GATILHOS PSICOLÓGICOS
+       01. Curiosidade                                                        02. Surpresa
+       Abra uma lacuna que a pessoa naturalmente queira fechar.               Quebre a expectativa com uma informação inesperada.
+       Ex.: “Existe um detalhe aqui que quase todo mundo ignora.”             Ex.: “O problema não é o que você está pensando.”
+
+       03. Contraste                                                          04. Especificidade
+       Compare duas realidades para criar tensão.                             Use números, tempo, contexto ou detalhes concretos.
+       Ex.: “A versão mais bonita não foi a que performou melhor.”            Ex.: “12 segundos mudaram a forma como esse vídeo foi visto.”
+
+       05. Prova social                                                       06. Autoridade
+       Mostre que outras pessoas já adotaram ou validaram algo.               Use experiência, evidência ou demonstração — sem inventar
+       Ex.: “Milhares de pessoas fizeram isso antes de você.”                 credenciais.
+                                                                              Ex.: “Depois de analisar centenas de vídeos, um padrão aparece.”
+
+       07. Identidade                                                         08. Pertencimento
+       Fale com a pessoa a partir de quem ela é ou quer ser.                  Crie sensação de grupo ou comunidade.
+       Ex.: “Se você leva seu conteúdo a sério, preste atenção nisso.”        Ex.: “Quem trabalha com conteúdo já percebeu esse movimento.”
+
+       09. Urgência                                                           10. Escassez
+       Mostre por que agir agora é relevante, sem fabricar escassez.          Mostre limitação real quando ela existir.
+       Ex.: “Se você vai publicar hoje, corrija isso antes.”                  Ex.: “Essa condição fica disponível até o fim da campanha.”
+
+       11. Desejo                                                             12. Medo
+       Conecte o conteúdo a uma transformação desejada.                       Apresente uma consequência plausível sem alarmismo.
+       Ex.: “A meta não é postar mais. É fazer cada postagem trabalhar        Ex.: “Esse erro pode estar fazendo você perder atenção sem
+       melhor.”                                                               perceber.”
+
+       13. Perda                                                              14. Novidade
+       Mostre o custo de continuar fazendo algo errado.                       Apresente uma mudança, tendência ou descoberta real.
+       Ex.: “Você pode estar gastando energia em uma parte que quase          Ex.: “O jeito de criar conteúdo está mudando por causa disso.”
+       ninguém vê.”
+
+       15. Segredo                                                            16. Erro
+       Posicione a informação como algo pouco percebido, sem                  Comece pelo erro para gerar identificação.
+       prometer segredo mágico.                                               Ex.: “Eu faria isso diferente hoje.”
+       Ex.: “Existe uma lógica por trás disso que quase nunca é
+       explicada.”
+
+       17. Falha                                                              18. Confissão
+       Use uma falha real como ponto de aprendizado.                          Revele uma conclusão ou mudança de opinião verdadeira.
+       Ex.: “Essa versão deu errado — e foi justamente por isso que           Ex.: “Eu costumava acreditar no contrário.”
+       chamou atenção.”
+
+       19. História                                                           20. Conflito
+       Abra uma narrativa no meio de uma situação.                            Apresente duas forças ou opiniões em choque.
+       Ex.: “E foi aí que tudo começou a dar errado.”                         Ex.: “Eles estavam fazendo tudo certo — menos isso.”
+
+       21. Pergunta                                                           22. Paradoxo
+       Faça uma pergunta que a pessoa possa responder mentalmente.            Mostre duas ideias aparentemente incompatíveis.
+       Ex.: “Você continuaria assistindo se soubesse disso?”                  Ex.: “Quanto mais você tenta parecer perfeito, mais previsível
+                                                                              pode ficar.”
+
+       23. Desafio                                                            24. Teste
+       Convide a pessoa a testar uma ideia.                                   Apresente uma experiência ou comparação real.
+       Ex.: “Tente isso no próximo vídeo e compare o resultado.”              Ex.: “Colocamos as duas versões lado a lado.”
+
+       25. Experimento                                                        26. Antes/depois
+       Mostre uma hipótese que será verificada.                               Crie contraste temporal ou de resultado.
+       Ex.: “Queríamos descobrir se isso realmente mudava a retenção.”        Ex.: “Antes eu fazia assim. Hoje faço assim.”
+
+       27. Lista                                                              28. Ranking
+       Prometa uma quantidade específica de pontos úteis.                     Crie expectativa sobre ordem ou escolha.
+       Ex.: “3 sinais de que seu hook está fraco.”                            Ex.: “Os 3 hooks mais fortes para esse tipo de conteúdo.”
+
+       29. Escolha                                                            30. Insider
+       Faça a pessoa comparar opções.                                         Dê acesso a um processo ou raciocínio real.
+       Ex.: “Qual dessas duas aberturas você assistiria?”                     Ex.: “É assim que eu penso antes de apertar gravar.”
+
+
+
+
+                                                        Psicologia Viral — Manual de Execução | 2
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       31. Bastidor                                                         32. Demonstração
+       Mostre o que normalmente fica escondido.                             Prove a ideia mostrando-a em ação.
+       Ex.: “O que você não vê por trás desse vídeo é isso.”                Ex.: “Olha o que acontece quando trocamos só a primeira frase.”
+
+       33. Visual                                                           34. Tempo
+       Use um elemento visual que faça a pessoa querer entender.            Use uma janela temporal específica.
+       Ex.: “Repara no detalhe que muda tudo nessa cena.”                   Ex.: “Em menos de 10 segundos você consegue testar isso.”
+
+       35. Custo                                                            36. Velocidade
+       Mostre impacto financeiro ou de recursos quando real.                Prometa compreensão ou execução mais rápida, sem exagero.
+       Ex.: “Esse detalhe pode economizar horas de edição.”                 Ex.: “Uma forma mais rápida de chegar a uma ideia forte.”
+
+       37. Simplicidade                                                     38. Quebra de padrão
+       Reduza algo complexo a um próximo passo claro.                       Comece de forma diferente do formato esperado.
+       Ex.: “Você só precisa mudar uma coisa para testar essa               Ex.: “Pare de começar seus vídeos assim.”
+       hipótese.”
+
+       39. Anti-conselho                                                    40. Mito
+       Negue uma recomendação popular e explique o porquê.                  Questione uma crença comum e traga evidência.
+       Ex.: “Não faça isso só porque todo mundo faz.”                       Ex.: “Isso parece verdade, mas não é tão simples.”
+
+       41. Verdade desconfortável                                           42. Alerta
+       Apresente uma conclusão difícil, mas útil.                           Chame atenção para um risco específico.
+       Ex.: “Seu problema talvez não seja falta de conteúdo.”               Ex.: “Antes de publicar, confira este detalhe.”
+
+       43. Diagnóstico                                                      44. Previsão
+       Ajude a pessoa a reconhecer um problema.                             Mostre uma tendência com base em sinais reais.
+       Ex.: “Se seus vídeos fazem isso, provavelmente o problema está       Ex.: “Esse formato está ganhando espaço por um motivo.”
+       aqui.”
+
+       45. Explicação                                                       46. Mecanismo
+       Prometa clareza sobre algo confuso.                                  Mostre a engrenagem por trás do resultado.
+       Ex.: “Aqui está por que isso funciona.”                              Ex.: “Não é sorte. Existe um mecanismo por trás disso.”
+
+       47. Aplicação                                                        48. Ação
+       Conecte a ideia diretamente à prática.                               Dê um próximo passo imediato.
+       Ex.: “Veja como adaptar isso ao seu próximo Reels.”                  Ex.: “Antes de gravar, escreva esta frase.”
+
+       49. Reciprocidade
+       Entregue valor real antes de pedir algo.
+       Ex.: “Salve este modelo para usar quando faltar ideia.”
+
+
+
+
+                                                      Psicologia Viral — Manual de Execução | 3
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+    500 HOOKS DE CURIOSIDADE — BANCO DE ADAPTAÇÃO
+    Use estes hooks como estruturas de abertura. Substitua o contexto pelo assunto real. O objetivo não é copiar a frase, mas
+    preservar o mecanismo de curiosidade e adaptá-lo ao nicho.
+
+         1. Existe um detalhe em Reels que quase ninguém percebe.             2. Eu demorei para entender isso sobre TikTok.
+
+         3. Quase todo mundo olha para Instagram pelo lado errado.            4. Você provavelmente nunca reparou nisso em conteúdo.
+
+         5. Existe uma razão para marketing funcionar desse jeito.            6. O que parece óbvio em vendas esconde outra coisa.
+
+         7. Antes de falar sobre branding, veja isso.                         8. Tem uma coisa em posicionamento que muda
+                                                                              completamente a percepção.
+
+         9. Se você entende storytelling, precisa saber disso.                10. Isso explica uma parte de personal branding que pouca
+                                                                              gente comenta.
+
+         11. Existe um detalhe em posicionamento que quase                    12. Eu demorei para entender isso sobre storytelling.
+         ninguém percebe.
+
+         13. Quase todo mundo olha para personal branding pelo                14. Você provavelmente nunca reparou nisso em
+         lado errado.                                                         criatividade.
+
+         15. Existe uma razão para roteiros funcionar desse jeito.            16. O que parece óbvio em edição esconde outra coisa.
+
+         17. Antes de falar sobre anúncios, veja isso.                        18. Tem uma coisa em negócios que muda completamente a
+                                                                              percepção.
+
+         19. Se você entende marca pessoal, precisa saber disso.              20. Isso explica uma parte de conteúdo de autoridade que
+                                                                              pouca gente comenta.
+
+         21. Existe um detalhe em negócios que quase ninguém                  22. Eu demorei para entender isso sobre marca pessoal.
+         percebe.
+
+         23. Quase todo mundo olha para conteúdo de autoridade                24. Você provavelmente nunca reparou nisso em vídeos
+         pelo lado errado.                                                    curtos.
+
+         25. Existe uma razão para YouTube Shorts funcionar desse             26. O que parece óbvio em social media esconde outra
+         jeito.                                                               coisa.
+
+         27. Antes de falar sobre criadores, veja isso.                       28. Tem uma coisa em empreendedores que muda
+                                                                              completamente a percepção.
+
+         29. Se você entende infoprodutos, precisa saber disso.               30. Isso explica uma parte de produtos digitais que pouca
+                                                                              gente comenta.
+
+         31. Existe um detalhe em empreendedores que quase                    32. Eu demorei para entender isso sobre infoprodutos.
+         ninguém percebe.
+
+         33. Quase todo mundo olha para produtos digitais pelo lado           34. Você provavelmente nunca reparou nisso em serviços.
+         errado.
+
+         35. Existe uma razão para consultoria funcionar desse jeito.         36. O que parece óbvio em educação esconde outra coisa.
+
+         37. Antes de falar sobre fitness, veja isso.                         38. Tem uma coisa em beleza que muda completamente a
+                                                                              percepção.
+
+         39. Se você entende moda, precisa saber disso.                       40. Isso explica uma parte de luxo que pouca gente
+                                                                              comenta.
+
+         41. Existe um detalhe em beleza que quase ninguém                    42. Eu demorei para entender isso sobre moda.
+         percebe.
+
+         43. Quase todo mundo olha para luxo pelo lado errado.                44. Você provavelmente nunca reparou nisso em lifestyle.
+
+         45. Existe uma razão para finanças funcionar desse jeito.            46. O que parece óbvio em tecnologia esconde outra coisa.
+
+         47. Antes de falar sobre IA, veja isso.                              48. Tem uma coisa em carreira que muda completamente a
+                                                                              percepção.
+
+         49. Se você entende produtividade, precisa saber disso.              50. Isso explica uma parte de hábitos que pouca gente
+                                                                              comenta.
+
+         51. Existe um detalhe em carreira que quase ninguém                  52. Eu demorei para entender isso sobre produtividade.
+         percebe.
+
+         53. Quase todo mundo olha para hábitos pelo lado errado.             54. Você provavelmente nunca reparou nisso em fotografia.
+
+
+
+
+                                                        Psicologia Viral — Manual de Execução | 4
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       55. Existe uma razão para cinema funcionar desse jeito.              56. O que parece óbvio em restaurantes esconde outra
+                                                                            coisa.
+
+       57. Antes de falar sobre imóveis, veja isso.                         58. Tem uma coisa em arquitetura que muda completamente
+                                                                            a percepção.
+
+       59. Se você entende medicina, precisa saber disso.                   60. Isso explica uma parte de odontologia que pouca gente
+                                                                            comenta.
+
+       61. Existe um detalhe em arquitetura que quase ninguém               62. Eu demorei para entender isso sobre medicina.
+       percebe.
+
+       63. Quase todo mundo olha para odontologia pelo lado                 64. Você provavelmente nunca reparou nisso em
+       errado.                                                              e-commerce.
+
+       65. Existe uma razão para copywriting funcionar desse jeito.         66. O que parece óbvio em tráfego pago esconde outra
+                                                                            coisa.
+
+       67. Antes de falar sobre design, veja isso.                          68. Tem uma coisa em comunicação que muda
+                                                                            completamente a percepção.
+
+       69. Se você entende Reels, precisa saber disso.                      70. Isso explica uma parte de TikTok que pouca gente
+                                                                            comenta.
+
+       71. Existe um detalhe em comunicação que quase ninguém               72. Eu demorei para entender isso sobre Reels.
+       percebe.
+
+       73. Quase todo mundo olha para TikTok pelo lado errado.              74. Você provavelmente nunca reparou nisso em Instagram.
+
+       75. Existe uma razão para conteúdo funcionar desse jeito.            76. O que parece óbvio em marketing esconde outra coisa.
+
+       77. Antes de falar sobre vendas, veja isso.                          78. Tem uma coisa em branding que muda completamente a
+                                                                            percepção.
+
+       79. Se você entende posicionamento, precisa saber disso.             80. Isso explica uma parte de storytelling que pouca gente
+                                                                            comenta.
+
+       81. Existe um detalhe em branding que quase ninguém                  82. Eu demorei para entender isso sobre posicionamento.
+       percebe.
+
+       83. Quase todo mundo olha para storytelling pelo lado                84. Você provavelmente nunca reparou nisso em personal
+       errado.                                                              branding.
+
+       85. Existe uma razão para criatividade funcionar desse jeito.        86. O que parece óbvio em roteiros esconde outra coisa.
+
+       87. Antes de falar sobre edição, veja isso.                          88. Tem uma coisa em anúncios que muda completamente a
+                                                                            percepção.
+
+       89. Se você entende negócios, precisa saber disso.                   90. Isso explica uma parte de marca pessoal que pouca
+                                                                            gente comenta.
+
+       91. Existe um detalhe em anúncios que quase ninguém                  92. Eu demorei para entender isso sobre negócios.
+       percebe.
+
+       93. Quase todo mundo olha para marca pessoal pelo lado               94. Você provavelmente nunca reparou nisso em conteúdo
+       errado.                                                              de autoridade.
+
+       95. Existe uma razão para vídeos curtos funcionar desse              96. O que parece óbvio em YouTube Shorts esconde outra
+       jeito.                                                               coisa.
+
+       97. Antes de falar sobre social media, veja isso.                    98. Tem uma coisa em criadores que muda completamente a
+                                                                            percepção.
+
+       99. Se você entende empreendedores, precisa saber disso.             100. Isso explica uma parte de infoprodutos que pouca gente
+                                                                            comenta.
+
+       101. Existe um detalhe em criadores que quase ninguém                102. Eu demorei para entender isso sobre empreendedores.
+       percebe.
+
+       103. Quase todo mundo olha para infoprodutos pelo lado               104. Você provavelmente nunca reparou nisso em produtos
+       errado.                                                              digitais.
+
+       105. Existe uma razão para serviços funcionar desse jeito.           106. O que parece óbvio em consultoria esconde outra coisa.
+
+       107. Antes de falar sobre educação, veja isso.                       108. Tem uma coisa em fitness que muda completamente a
+                                                                            percepção.
+
+       109. Se você entende beleza, precisa saber disso.                    110. Isso explica uma parte de moda que pouca gente
+                                                                            comenta.
+
+
+
+                                                      Psicologia Viral — Manual de Execução | 5
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       111. Existe um detalhe em fitness que quase ninguém                112. Eu demorei para entender isso sobre beleza.
+       percebe.
+
+       113. Quase todo mundo olha para moda pelo lado errado.             114. Você provavelmente nunca reparou nisso em luxo.
+
+       115. Existe uma razão para lifestyle funcionar desse jeito.        116. O que parece óbvio em finanças esconde outra coisa.
+
+       117. Antes de falar sobre tecnologia, veja isso.                   118. Tem uma coisa em IA que muda completamente a
+                                                                          percepção.
+
+       119. Se você entende carreira, precisa saber disso.                120. Isso explica uma parte de produtividade que pouca
+                                                                          gente comenta.
+
+       121. Existe um detalhe em IA que quase ninguém percebe.            122. Eu demorei para entender isso sobre carreira.
+
+       123. Quase todo mundo olha para produtividade pelo lado            124. Você provavelmente nunca reparou nisso em hábitos.
+       errado.
+
+       125. Existe uma razão para fotografia funcionar desse jeito.       126. O que parece óbvio em cinema esconde outra coisa.
+
+       127. Antes de falar sobre restaurantes, veja isso.                 128. Tem uma coisa em imóveis que muda completamente a
+                                                                          percepção.
+
+       129. Se você entende arquitetura, precisa saber disso.             130. Isso explica uma parte de medicina que pouca gente
+                                                                          comenta.
+
+       131. Existe um detalhe em imóveis que quase ninguém                132. Eu demorei para entender isso sobre arquitetura.
+       percebe.
+
+       133. Quase todo mundo olha para medicina pelo lado                 134. Você provavelmente nunca reparou nisso em
+       errado.                                                            odontologia.
+
+       135. Existe uma razão para e-commerce funcionar desse              136. O que parece óbvio em copywriting esconde outra
+       jeito.                                                             coisa.
+
+       137. Antes de falar sobre tráfego pago, veja isso.                 138. Tem uma coisa em design que muda completamente a
+                                                                          percepção.
+
+       139. Se você entende comunicação, precisa saber disso.             140. Isso explica uma parte de Reels que pouca gente
+                                                                          comenta.
+
+       141. Existe um detalhe em design que quase ninguém                 142. Eu demorei para entender isso sobre comunicação.
+       percebe.
+
+       143. Quase todo mundo olha para Reels pelo lado errado.            144. Você provavelmente nunca reparou nisso em TikTok.
+
+       145. Existe uma razão para Instagram funcionar desse jeito.        146. O que parece óbvio em conteúdo esconde outra coisa.
+
+       147. Antes de falar sobre marketing, veja isso.                    148. Tem uma coisa em vendas que muda completamente a
+                                                                          percepção.
+
+       149. Se você entende branding, precisa saber disso.                150. Isso explica uma parte de posicionamento que pouca
+                                                                          gente comenta.
+
+       151. Existe um detalhe em vendas que quase ninguém                 152. Eu demorei para entender isso sobre branding.
+       percebe.
+
+       153. Quase todo mundo olha para posicionamento pelo lado           154. Você provavelmente nunca reparou nisso em
+       errado.                                                            storytelling.
+
+       155. Existe uma razão para personal branding funcionar             156. O que parece óbvio em criatividade esconde outra
+       desse jeito.                                                       coisa.
+
+       157. Antes de falar sobre roteiros, veja isso.                     158. Tem uma coisa em edição que muda completamente a
+                                                                          percepção.
+
+       159. Se você entende anúncios, precisa saber disso.                160. Isso explica uma parte de negócios que pouca gente
+                                                                          comenta.
+
+       161. Existe um detalhe em edição que quase ninguém                 162. Eu demorei para entender isso sobre anúncios.
+       percebe.
+
+       163. Quase todo mundo olha para negócios pelo lado                 164. Você provavelmente nunca reparou nisso em marca
+       errado.                                                            pessoal.
+
+       165. Existe uma razão para conteúdo de autoridade                  166. O que parece óbvio em vídeos curtos esconde outra
+       funcionar desse jeito.                                             coisa.
+
+
+
+
+                                                    Psicologia Viral — Manual de Execução | 6
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       167. Antes de falar sobre YouTube Shorts, veja isso.               168. Tem uma coisa em social media que muda
+                                                                          completamente a percepção.
+
+       169. Se você entende criadores, precisa saber disso.               170. Isso explica uma parte de empreendedores que pouca
+                                                                          gente comenta.
+
+       171. Existe um detalhe em social media que quase ninguém           172. Eu demorei para entender isso sobre criadores.
+       percebe.
+
+       173. Quase todo mundo olha para empreendedores pelo                174. Você provavelmente nunca reparou nisso em
+       lado errado.                                                       infoprodutos.
+
+       175. Existe uma razão para produtos digitais funcionar desse       176. O que parece óbvio em serviços esconde outra coisa.
+       jeito.
+
+       177. Antes de falar sobre consultoria, veja isso.                  178. Tem uma coisa em educação que muda completamente
+                                                                          a percepção.
+
+       179. Se você entende fitness, precisa saber disso.                 180. Isso explica uma parte de beleza que pouca gente
+                                                                          comenta.
+
+       181. Existe um detalhe em educação que quase ninguém               182. Eu demorei para entender isso sobre fitness.
+       percebe.
+
+       183. Quase todo mundo olha para beleza pelo lado errado.           184. Você provavelmente nunca reparou nisso em moda.
+
+       185. Existe uma razão para luxo funcionar desse jeito.             186. O que parece óbvio em lifestyle esconde outra coisa.
+
+       187. Antes de falar sobre finanças, veja isso.                     188. Tem uma coisa em tecnologia que muda
+                                                                          completamente a percepção.
+
+       189. Se você entende IA, precisa saber disso.                      190. Isso explica uma parte de carreira que pouca gente
+                                                                          comenta.
+
+       191. Existe um detalhe em tecnologia que quase ninguém             192. Eu demorei para entender isso sobre IA.
+       percebe.
+
+       193. Quase todo mundo olha para carreira pelo lado errado.         194. Você provavelmente nunca reparou nisso em
+                                                                          produtividade.
+
+       195. Existe uma razão para hábitos funcionar desse jeito.          196. O que parece óbvio em fotografia esconde outra coisa.
+
+       197. Antes de falar sobre cinema, veja isso.                       198. Tem uma coisa em restaurantes que muda
+                                                                          completamente a percepção.
+
+       199. Se você entende imóveis, precisa saber disso.                 200. Isso explica uma parte de arquitetura que pouca gente
+                                                                          comenta.
+
+       201. Existe um detalhe em restaurantes que quase ninguém           202. Eu demorei para entender isso sobre imóveis.
+       percebe.
+
+       203. Quase todo mundo olha para arquitetura pelo lado              204. Você provavelmente nunca reparou nisso em medicina.
+       errado.
+
+       205. Existe uma razão para odontologia funcionar desse             206. O que parece óbvio em e-commerce esconde outra
+       jeito.                                                             coisa.
+
+       207. Antes de falar sobre copywriting, veja isso.                  208. Tem uma coisa em tráfego pago que muda
+                                                                          completamente a percepção.
+
+       209. Se você entende design, precisa saber disso.                  210. Isso explica uma parte de comunicação que pouca
+                                                                          gente comenta.
+
+       211. Existe um detalhe em tráfego pago que quase ninguém           212. Eu demorei para entender isso sobre design.
+       percebe.
+
+       213. Quase todo mundo olha para comunicação pelo lado              214. Você provavelmente nunca reparou nisso em Reels.
+       errado.
+
+       215. Existe uma razão para TikTok funcionar desse jeito.           216. O que parece óbvio em Instagram esconde outra coisa.
+
+       217. Antes de falar sobre conteúdo, veja isso.                     218. Tem uma coisa em marketing que muda
+                                                                          completamente a percepção.
+
+       219. Se você entende vendas, precisa saber disso.                  220. Isso explica uma parte de branding que pouca gente
+                                                                          comenta.
+
+       221. Existe um detalhe em marketing que quase ninguém              222. Eu demorei para entender isso sobre vendas.
+       percebe.
+
+
+
+                                                    Psicologia Viral — Manual de Execução | 7
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       223. Quase todo mundo olha para branding pelo lado errado.          224. Você provavelmente nunca reparou nisso em
+                                                                           posicionamento.
+
+       225. Existe uma razão para storytelling funcionar desse jeito.      226. O que parece óbvio em personal branding esconde
+                                                                           outra coisa.
+
+       227. Antes de falar sobre criatividade, veja isso.                  228. Tem uma coisa em roteiros que muda completamente a
+                                                                           percepção.
+
+       229. Se você entende edição, precisa saber disso.                   230. Isso explica uma parte de anúncios que pouca gente
+                                                                           comenta.
+
+       231. Existe um detalhe em roteiros que quase ninguém                232. Eu demorei para entender isso sobre edição.
+       percebe.
+
+       233. Quase todo mundo olha para anúncios pelo lado                  234. Você provavelmente nunca reparou nisso em negócios.
+       errado.
+
+       235. Existe uma razão para marca pessoal funcionar desse            236. O que parece óbvio em conteúdo de autoridade
+       jeito.                                                              esconde outra coisa.
+
+       237. Antes de falar sobre vídeos curtos, veja isso.                 238. Tem uma coisa em YouTube Shorts que muda
+                                                                           completamente a percepção.
+
+       239. Se você entende social media, precisa saber disso.             240. Isso explica uma parte de criadores que pouca gente
+                                                                           comenta.
+
+       241. Existe um detalhe em YouTube Shorts que quase                  242. Eu demorei para entender isso sobre social media.
+       ninguém percebe.
+
+       243. Quase todo mundo olha para criadores pelo lado                 244. Você provavelmente nunca reparou nisso em
+       errado.                                                             empreendedores.
+
+       245. Existe uma razão para infoprodutos funcionar desse             246. O que parece óbvio em produtos digitais esconde outra
+       jeito.                                                              coisa.
+
+       247. Antes de falar sobre serviços, veja isso.                      248. Tem uma coisa em consultoria que muda
+                                                                           completamente a percepção.
+
+       249. Se você entende educação, precisa saber disso.                 250. Isso explica uma parte de fitness que pouca gente
+                                                                           comenta.
+
+       251. Existe um detalhe em consultoria que quase ninguém             252. Eu demorei para entender isso sobre educação.
+       percebe.
+
+       253. Quase todo mundo olha para fitness pelo lado errado.           254. Você provavelmente nunca reparou nisso em beleza.
+
+       255. Existe uma razão para moda funcionar desse jeito.              256. O que parece óbvio em luxo esconde outra coisa.
+
+       257. Antes de falar sobre lifestyle, veja isso.                     258. Tem uma coisa em finanças que muda completamente
+                                                                           a percepção.
+
+       259. Se você entende tecnologia, precisa saber disso.               260. Isso explica uma parte de IA que pouca gente comenta.
+
+       261. Existe um detalhe em finanças que quase ninguém                262. Eu demorei para entender isso sobre tecnologia.
+       percebe.
+
+       263. Quase todo mundo olha para IA pelo lado errado.                264. Você provavelmente nunca reparou nisso em carreira.
+
+       265. Existe uma razão para produtividade funcionar desse            266. O que parece óbvio em hábitos esconde outra coisa.
+       jeito.
+
+       267. Antes de falar sobre fotografia, veja isso.                    268. Tem uma coisa em cinema que muda completamente a
+                                                                           percepção.
+
+       269. Se você entende restaurantes, precisa saber disso.             270. Isso explica uma parte de imóveis que pouca gente
+                                                                           comenta.
+
+       271. Existe um detalhe em cinema que quase ninguém                  272. Eu demorei para entender isso sobre restaurantes.
+       percebe.
+
+       273. Quase todo mundo olha para imóveis pelo lado errado.           274. Você provavelmente nunca reparou nisso em
+                                                                           arquitetura.
+
+       275. Existe uma razão para medicina funcionar desse jeito.          276. O que parece óbvio em odontologia esconde outra
+                                                                           coisa.
+
+       277. Antes de falar sobre e-commerce, veja isso.                    278. Tem uma coisa em copywriting que muda
+                                                                           completamente a percepção.
+
+
+
+                                                     Psicologia Viral — Manual de Execução | 8
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       279. Se você entende tráfego pago, precisa saber disso.            280. Isso explica uma parte de design que pouca gente
+                                                                          comenta.
+
+       281. Existe um detalhe em copywriting que quase ninguém            282. Eu demorei para entender isso sobre tráfego pago.
+       percebe.
+
+       283. Quase todo mundo olha para design pelo lado errado.           284. Você provavelmente nunca reparou nisso em
+                                                                          comunicação.
+
+       285. Existe uma razão para Reels funcionar desse jeito.            286. O que parece óbvio em TikTok esconde outra coisa.
+
+       287. Antes de falar sobre Instagram, veja isso.                    288. Tem uma coisa em conteúdo que muda completamente
+                                                                          a percepção.
+
+       289. Se você entende marketing, precisa saber disso.               290. Isso explica uma parte de vendas que pouca gente
+                                                                          comenta.
+
+       291. Existe um detalhe em conteúdo que quase ninguém               292. Eu demorei para entender isso sobre marketing.
+       percebe.
+
+       293. Quase todo mundo olha para vendas pelo lado errado.           294. Você provavelmente nunca reparou nisso em branding.
+
+       295. Existe uma razão para posicionamento funcionar desse          296. O que parece óbvio em storytelling esconde outra coisa.
+       jeito.
+
+       297. Antes de falar sobre personal branding, veja isso.            298. Tem uma coisa em criatividade que muda
+                                                                          completamente a percepção.
+
+       299. Se você entende roteiros, precisa saber disso.                300. Isso explica uma parte de edição que pouca gente
+                                                                          comenta.
+
+       301. Existe um detalhe em criatividade que quase ninguém           302. Eu demorei para entender isso sobre roteiros.
+       percebe.
+
+       303. Quase todo mundo olha para edição pelo lado errado.           304. Você provavelmente nunca reparou nisso em anúncios.
+
+       305. Existe uma razão para negócios funcionar desse jeito.         306. O que parece óbvio em marca pessoal esconde outra
+                                                                          coisa.
+
+       307. Antes de falar sobre conteúdo de autoridade, veja isso.       308. Tem uma coisa em vídeos curtos que muda
+                                                                          completamente a percepção.
+
+       309. Se você entende YouTube Shorts, precisa saber disso.          310. Isso explica uma parte de social media que pouca gente
+                                                                          comenta.
+
+       311. Existe um detalhe em vídeos curtos que quase ninguém          312. Eu demorei para entender isso sobre YouTube Shorts.
+       percebe.
+
+       313. Quase todo mundo olha para social media pelo lado             314. Você provavelmente nunca reparou nisso em criadores.
+       errado.
+
+       315. Existe uma razão para empreendedores funcionar                316. O que parece óbvio em infoprodutos esconde outra
+       desse jeito.                                                       coisa.
+
+       317. Antes de falar sobre produtos digitais, veja isso.            318. Tem uma coisa em serviços que muda completamente
+                                                                          a percepção.
+
+       319. Se você entende consultoria, precisa saber disso.             320. Isso explica uma parte de educação que pouca gente
+                                                                          comenta.
+
+       321. Existe um detalhe em serviços que quase ninguém               322. Eu demorei para entender isso sobre consultoria.
+       percebe.
+
+       323. Quase todo mundo olha para educação pelo lado                 324. Você provavelmente nunca reparou nisso em fitness.
+       errado.
+
+       325. Existe uma razão para beleza funcionar desse jeito.           326. O que parece óbvio em moda esconde outra coisa.
+
+       327. Antes de falar sobre luxo, veja isso.                         328. Tem uma coisa em lifestyle que muda completamente a
+                                                                          percepção.
+
+       329. Se você entende finanças, precisa saber disso.                330. Isso explica uma parte de tecnologia que pouca gente
+                                                                          comenta.
+
+       331. Existe um detalhe em lifestyle que quase ninguém              332. Eu demorei para entender isso sobre finanças.
+       percebe.
+
+       333. Quase todo mundo olha para tecnologia pelo lado               334. Você provavelmente nunca reparou nisso em IA.
+       errado.
+
+
+
+                                                    Psicologia Viral — Manual de Execução | 9
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       335. Existe uma razão para carreira funcionar desse jeito.         336. O que parece óbvio em produtividade esconde outra
+                                                                          coisa.
+
+       337. Antes de falar sobre hábitos, veja isso.                      338. Tem uma coisa em fotografia que muda completamente
+                                                                          a percepção.
+
+       339. Se você entende cinema, precisa saber disso.                  340. Isso explica uma parte de restaurantes que pouca gente
+                                                                          comenta.
+
+       341. Existe um detalhe em fotografia que quase ninguém             342. Eu demorei para entender isso sobre cinema.
+       percebe.
+
+       343. Quase todo mundo olha para restaurantes pelo lado             344. Você provavelmente nunca reparou nisso em imóveis.
+       errado.
+
+       345. Existe uma razão para arquitetura funcionar desse jeito.      346. O que parece óbvio em medicina esconde outra coisa.
+
+       347. Antes de falar sobre odontologia, veja isso.                  348. Tem uma coisa em e-commerce que muda
+                                                                          completamente a percepção.
+
+       349. Se você entende copywriting, precisa saber disso.             350. Isso explica uma parte de tráfego pago que pouca gente
+                                                                          comenta.
+
+       351. Existe um detalhe em e-commerce que quase ninguém             352. Eu demorei para entender isso sobre copywriting.
+       percebe.
+
+       353. Quase todo mundo olha para tráfego pago pelo lado             354. Você provavelmente nunca reparou nisso em design.
+       errado.
+
+       355. Existe uma razão para comunicação funcionar desse             356. O que parece óbvio em Reels esconde outra coisa.
+       jeito.
+
+       357. Antes de falar sobre TikTok, veja isso.                       358. Tem uma coisa em Instagram que muda
+                                                                          completamente a percepção.
+
+       359. Se você entende conteúdo, precisa saber disso.                360. Isso explica uma parte de marketing que pouca gente
+                                                                          comenta.
+
+       361. Existe um detalhe em Instagram que quase ninguém              362. Eu demorei para entender isso sobre conteúdo.
+       percebe.
+
+       363. Quase todo mundo olha para marketing pelo lado                364. Você provavelmente nunca reparou nisso em vendas.
+       errado.
+
+       365. Existe uma razão para branding funcionar desse jeito.         366. O que parece óbvio em posicionamento esconde outra
+                                                                          coisa.
+
+       367. Antes de falar sobre storytelling, veja isso.                 368. Tem uma coisa em personal branding que muda
+                                                                          completamente a percepção.
+
+       369. Se você entende criatividade, precisa saber disso.            370. Isso explica uma parte de roteiros que pouca gente
+                                                                          comenta.
+
+       371. Existe um detalhe em personal branding que quase              372. Eu demorei para entender isso sobre criatividade.
+       ninguém percebe.
+
+       373. Quase todo mundo olha para roteiros pelo lado errado.         374. Você provavelmente nunca reparou nisso em edição.
+
+       375. Existe uma razão para anúncios funcionar desse jeito.         376. O que parece óbvio em negócios esconde outra coisa.
+
+       377. Antes de falar sobre marca pessoal, veja isso.                378. Tem uma coisa em conteúdo de autoridade que muda
+                                                                          completamente a percepção.
+
+       379. Se você entende vídeos curtos, precisa saber disso.           380. Isso explica uma parte de YouTube Shorts que pouca
+                                                                          gente comenta.
+
+       381. Existe um detalhe em conteúdo de autoridade que               382. Eu demorei para entender isso sobre vídeos curtos.
+       quase ninguém percebe.
+
+       383. Quase todo mundo olha para YouTube Shorts pelo lado           384. Você provavelmente nunca reparou nisso em social
+       errado.                                                            media.
+
+       385. Existe uma razão para criadores funcionar desse jeito.        386. O que parece óbvio em empreendedores esconde outra
+                                                                          coisa.
+
+       387. Antes de falar sobre infoprodutos, veja isso.                 388. Tem uma coisa em produtos digitais que muda
+                                                                          completamente a percepção.
+
+
+
+
+                                                    Psicologia Viral — Manual de Execução | 10
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       389. Se você entende serviços, precisa saber disso.                 390. Isso explica uma parte de consultoria que pouca gente
+                                                                           comenta.
+
+       391. Existe um detalhe em produtos digitais que quase               392. Eu demorei para entender isso sobre serviços.
+       ninguém percebe.
+
+       393. Quase todo mundo olha para consultoria pelo lado               394. Você provavelmente nunca reparou nisso em
+       errado.                                                             educação.
+
+       395. Existe uma razão para fitness funcionar desse jeito.           396. O que parece óbvio em beleza esconde outra coisa.
+
+       397. Antes de falar sobre moda, veja isso.                          398. Tem uma coisa em luxo que muda completamente a
+                                                                           percepção.
+
+       399. Se você entende lifestyle, precisa saber disso.                400. Isso explica uma parte de finanças que pouca gente
+                                                                           comenta.
+
+       401. Existe um detalhe em luxo que quase ninguém percebe.           402. Eu demorei para entender isso sobre lifestyle.
+
+       403. Quase todo mundo olha para finanças pelo lado errado.          404. Você provavelmente nunca reparou nisso em
+                                                                           tecnologia.
+
+       405. Existe uma razão para IA funcionar desse jeito.                406. O que parece óbvio em carreira esconde outra coisa.
+
+       407. Antes de falar sobre produtividade, veja isso.                 408. Tem uma coisa em hábitos que muda completamente a
+                                                                           percepção.
+
+       409. Se você entende fotografia, precisa saber disso.               410. Isso explica uma parte de cinema que pouca gente
+                                                                           comenta.
+
+       411. Existe um detalhe em hábitos que quase ninguém                 412. Eu demorei para entender isso sobre fotografia.
+       percebe.
+
+       413. Quase todo mundo olha para cinema pelo lado errado.            414. Você provavelmente nunca reparou nisso em
+                                                                           restaurantes.
+
+       415. Existe uma razão para imóveis funcionar desse jeito.           416. O que parece óbvio em arquitetura esconde outra coisa.
+
+       417. Antes de falar sobre medicina, veja isso.                      418. Tem uma coisa em odontologia que muda
+                                                                           completamente a percepção.
+
+       419. Se você entende e-commerce, precisa saber disso.               420. Isso explica uma parte de copywriting que pouca gente
+                                                                           comenta.
+
+       421. Existe um detalhe em odontologia que quase ninguém             422. Eu demorei para entender isso sobre e-commerce.
+       percebe.
+
+       423. Quase todo mundo olha para copywriting pelo lado               424. Você provavelmente nunca reparou nisso em tráfego
+       errado.                                                             pago.
+
+       425. Existe uma razão para design funcionar desse jeito.            426. O que parece óbvio em comunicação esconde outra
+                                                                           coisa.
+
+       427. Antes de falar sobre Reels, veja isso.                         428. Tem uma coisa em TikTok que muda completamente a
+                                                                           percepção.
+
+       429. Se você entende Instagram, precisa saber disso.                430. Isso explica uma parte de conteúdo que pouca gente
+                                                                           comenta.
+
+       431. Existe um detalhe em TikTok que quase ninguém                  432. Eu demorei para entender isso sobre Instagram.
+       percebe.
+
+       433. Quase todo mundo olha para conteúdo pelo lado                  434. Você provavelmente nunca reparou nisso em
+       errado.                                                             marketing.
+
+       435. Existe uma razão para vendas funcionar desse jeito.            436. O que parece óbvio em branding esconde outra coisa.
+
+       437. Antes de falar sobre posicionamento, veja isso.                438. Tem uma coisa em storytelling que muda
+                                                                           completamente a percepção.
+
+       439. Se você entende personal branding, precisa saber               440. Isso explica uma parte de criatividade que pouca gente
+       disso.                                                              comenta.
+
+       441. Existe um detalhe em storytelling que quase ninguém            442. Eu demorei para entender isso sobre personal
+       percebe.                                                            branding.
+
+       443. Quase todo mundo olha para criatividade pelo lado              444. Você provavelmente nunca reparou nisso em roteiros.
+       errado.
+
+
+
+
+                                                     Psicologia Viral — Manual de Execução | 11
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+       445. Existe uma razão para edição funcionar desse jeito.          446. O que parece óbvio em anúncios esconde outra coisa.
+
+       447. Antes de falar sobre negócios, veja isso.                    448. Tem uma coisa em marca pessoal que muda
+                                                                         completamente a percepção.
+
+       449. Se você entende conteúdo de autoridade, precisa saber        450. Isso explica uma parte de vídeos curtos que pouca
+       disso.                                                            gente comenta.
+
+       451. Existe um detalhe em marca pessoal que quase                 452. Eu demorei para entender isso sobre conteúdo de
+       ninguém percebe.                                                  autoridade.
+
+       453. Quase todo mundo olha para vídeos curtos pelo lado           454. Você provavelmente nunca reparou nisso em YouTube
+       errado.                                                           Shorts.
+
+       455. Existe uma razão para social media funcionar desse           456. O que parece óbvio em criadores esconde outra coisa.
+       jeito.
+
+       457. Antes de falar sobre empreendedores, veja isso.              458. Tem uma coisa em infoprodutos que muda
+                                                                         completamente a percepção.
+
+       459. Se você entende produtos digitais, precisa saber disso.      460. Isso explica uma parte de serviços que pouca gente
+                                                                         comenta.
+
+       461. Existe um detalhe em infoprodutos que quase ninguém          462. Eu demorei para entender isso sobre produtos digitais.
+       percebe.
+
+       463. Quase todo mundo olha para serviços pelo lado errado.        464. Você provavelmente nunca reparou nisso em
+                                                                         consultoria.
+
+       465. Existe uma razão para educação funcionar desse jeito.        466. O que parece óbvio em fitness esconde outra coisa.
+
+       467. Antes de falar sobre beleza, veja isso.                      468. Tem uma coisa em moda que muda completamente a
+                                                                         percepção.
+
+       469. Se você entende luxo, precisa saber disso.                   470. Isso explica uma parte de lifestyle que pouca gente
+                                                                         comenta.
+
+       471. Existe um detalhe em moda que quase ninguém                  472. Eu demorei para entender isso sobre luxo.
+       percebe.
+
+       473. Quase todo mundo olha para lifestyle pelo lado errado.       474. Você provavelmente nunca reparou nisso em finanças.
+
+       475. Existe uma razão para tecnologia funcionar desse jeito.      476. O que parece óbvio em IA esconde outra coisa.
+
+       477. Antes de falar sobre carreira, veja isso.                    478. Tem uma coisa em produtividade que muda
+                                                                         completamente a percepção.
+
+       479. Se você entende hábitos, precisa saber disso.                480. Isso explica uma parte de fotografia que pouca gente
+                                                                         comenta.
+
+       481. Existe um detalhe em produtividade que quase ninguém         482. Eu demorei para entender isso sobre hábitos.
+       percebe.
+
+       483. Quase todo mundo olha para fotografia pelo lado              484. Você provavelmente nunca reparou nisso em cinema.
+       errado.
+
+       485. Existe uma razão para restaurantes funcionar desse           486. O que parece óbvio em imóveis esconde outra coisa.
+       jeito.
+
+       487. Antes de falar sobre arquitetura, veja isso.                 488. Tem uma coisa em medicina que muda completamente
+                                                                         a percepção.
+
+       489. Se você entende odontologia, precisa saber disso.            490. Isso explica uma parte de e-commerce que pouca gente
+                                                                         comenta.
+
+       491. Existe um detalhe em medicina que quase ninguém              492. Eu demorei para entender isso sobre odontologia.
+       percebe.
+
+       493. Quase todo mundo olha para e-commerce pelo lado              494. Você provavelmente nunca reparou nisso em
+       errado.                                                           copywriting.
+
+       495. Existe uma razão para tráfego pago funcionar desse           496. O que parece óbvio em design esconde outra coisa.
+       jeito.
+
+       497. Antes de falar sobre comunicação, veja isso.                 498. Tem uma coisa em Reels que muda completamente a
+                                                                         percepção.
+
+       499. Se você entende TikTok, precisa saber disso.                 500. Isso explica uma parte de Instagram que pouca gente
+                                                                         comenta.
+
+
+
+                                                   Psicologia Viral — Manual de Execução | 12
+Licensed to alefotografo@alefotografo.com.br - Alexandre Machado
+
+
+
+    PROMPT OPERACIONAL
+        Você é um estrategista de conteúdo baseado na metodologia Psicologia Viral.
+
+        Receba: tema, nicho, público, objetivo e posicionamento.
+
+        1. Encontre o melhor ângulo do tema.
+        2. Escolha 2 ou 3 gatilhos psicológicos compatíveis.
+        3. Crie um hook curto que abra uma lacuna de informação, tensão, identificação ou curiosidade.
+        4. Adapte qualquer estrutura de hook ao contexto; nunca copie mecanicamente.
+        5. Desenvolva a resposta do hook com clareza, especificidade e mecanismo.
+        6. Crie uma virada/insight.
+        7. Finalize com CTA coerente com o objetivo.
+        8. Faça o roteiro soar falado, humano e específico.
+
+        Use os 49 gatilhos e os 500 hooks como repertório. Não invente provas, números, credenciais, escassez ou resultados.
+        Não use clickbait que o conteúdo não sustente.
+
+        Formato:
+        HOOK
+        DESENVOLVIMENTO
+        VIRADA
+        CTA
+        DIREÇÃO DE GRAVAÇÃO (se útil)
+
+        Antes de responder, pense: “Qual é a coisa mais interessante que existe dentro deste tema e qual lacuna faria a pessoa
+        querer continuar?”
+
+
+
+
+                                                Psicologia Viral — Manual de Execução | 13
+

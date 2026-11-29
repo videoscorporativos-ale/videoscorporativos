@@ -6,11 +6,13 @@ type Segmento = {
   indicado: string;
   beneficio: string;
   cta: string;
+  cover: string;
 };
 
 const segmentos: Segmento[] = [
   {
     title: "Empresas e indústrias",
+    cover: "VzEBf22nMJg",
     dor: "A operação é complexa e difícil de explicar em texto ou apresentação de slides.",
     indicado: "Vídeo institucional e vídeo de processo, gravados na planta ou no escritório.",
     beneficio: "Encurta a explicação técnica em reuniões, licitações e propostas comerciais.",
@@ -18,6 +20,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "Clínicas e hospitais",
+    cover: "0fYFQ9PCQhM",
     dor: "O paciente decide por confiança e chega ao site sem conhecer a estrutura nem a equipe.",
     indicado: "Vídeo institucional da estrutura e vídeos curtos de explicação de procedimentos.",
     beneficio: "Reduz a insegurança antes do agendamento e valoriza o atendimento.",
@@ -25,6 +28,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "Escritórios de advocacia",
+    cover: "ITBhZlBQd6E",
     dor: "O serviço é intangível e a escolha depende da autoridade percebida do profissional.",
     indicado: "Vídeo institucional sóbrio e série de vídeos de conteúdo com os sócios.",
     beneficio: "Constrói autoridade e sustenta a indicação com material próprio.",
@@ -32,6 +36,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "Empresas de logística",
+    cover: "T4Uh7_Zcka8",
     dor: "Frota, armazém e capacidade operacional só convencem quando são vistos.",
     indicado: "Vídeo institucional em CDs e filiais, mais vídeo de processo operacional.",
     beneficio: "Prova capacidade de atendimento em negociações de contrato.",
@@ -39,6 +44,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "RH e treinamento",
+    cover: "Js0RdcfsXo4",
     dor: "O mesmo treinamento é repetido presencialmente e a rotatividade consome a agenda.",
     indicado: "Vídeo de treinamento e vídeo de integração modulados por tema.",
     beneficio: "Padroniza a informação e libera horas do time interno.",
@@ -46,6 +52,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "Marketing e comunicação",
+    cover: "z_98miIgOZA",
     dor: "Falta material de vídeo com constância e padrão para alimentar os canais.",
     indicado: "Vídeo comercial, reels corporativos e cortes para campanhas.",
     beneficio: "Mantém a presença digital ativa sem cair na estética genérica de banco de imagens.",
@@ -53,6 +60,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "Eventos corporativos",
+    cover: "gSngB97GbcQ",
     dor: "O evento acontece, gera investimento alto e sobra pouco material aproveitável.",
     indicado: "Cobertura em vídeo, aftermovie, gravação de palestras e depoimentos no local.",
     beneficio: "Transforma o evento em conteúdo para relatório interno e divulgação da próxima edição.",
@@ -60,6 +68,7 @@ const segmentos: Segmento[] = [
   },
   {
     title: "Profissionais liberais",
+    cover: "qsmVfufY6TM",
     dor: "A venda depende de reputação pessoal, mas não há nada em vídeo que mostre o trabalho.",
     indicado: "Vídeo de apresentação profissional e cortes verticais para redes.",
     beneficio: "Aproxima o cliente antes do primeiro contato e diferencia da concorrência.",
@@ -82,8 +91,19 @@ export function Segmentos() {
           {segmentos.map((s) => (
             <article
               key={s.title}
-              className="flex flex-col rounded-3xl border border-border bg-surface/30 p-7 transition hover:border-brand/40"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface/30 p-7 transition hover:border-brand/40"
             >
+<div className="relative -mx-7 -mt-7 mb-5 aspect-[16/9] overflow-hidden rounded-t-[inherit] border-b border-border bg-surface">
+                <img
+                  src={`https://i.ytimg.com/vi/${s.cover}/hqdefault.jpg`}
+                  alt={`Capa: ${s.title} — vídeo real produzido por Ale Fotógrafo`}
+                  width={480}
+                  height={270}
+                  loading="lazy"
+                  decoding="async"
+                  className="size-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                />
+              </div>
               <h3 className="font-display text-xl font-medium">{s.title}</h3>
               <dl className="mt-5 space-y-4 text-sm leading-relaxed">
                 <div>

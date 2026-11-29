@@ -1,1 +1,2 @@
 - Marketing copy (hero, Reels scripts, blog hooks) follows docs/psicologia-viral-manual.txt: hook that opens a gap, 2-3 compatible triggers, delivery, twist, CTA; never fabricate claims. Why: user-provided copy method.
+- Visual work follows DESIGN_SYSTEM.md (agency standard, user-provided). Why: user made it mandatory for all future changes.

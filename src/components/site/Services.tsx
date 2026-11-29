@@ -15,6 +15,7 @@ export type ServiceBlock = {
   slug?: string;
   title: string;
   Icon: LucideIcon;
+  cover: string;
   para: string;
   quando: string;
   entrega: string;
@@ -27,6 +28,7 @@ export const services: ServiceBlock[] = [
     slug: "/video-institucional-sao-paulo",
     title: "Vídeo institucional",
     Icon: Building2,
+    cover: "VzEBf22nMJg",
     para: "Indústrias, empresas de logística, escritórios de advocacia e companhias que precisam apresentar estrutura e credibilidade.",
     quando: "Em propostas comerciais, no site, em licitações, em feiras e na apresentação da empresa para novos clientes e investidores.",
     entrega: "Roteiro, direção de cena, captação em suas unidades, edição, color grading, trilha e versões para site, YouTube e apresentações.",
@@ -37,6 +39,7 @@ export const services: ServiceBlock[] = [
     slug: "/video-corporativo-sao-paulo",
     title: "Vídeo corporativo",
     Icon: Briefcase,
+    cover: "aOiYST9L8ec",
     para: "Departamentos de marketing e comunicação que precisam de vídeo para campanhas, produtos, processos e comunicados.",
     quando: "No lançamento de um produto ou serviço, na explicação de um processo interno ou no reforço de uma campanha comercial.",
     entrega: "Planejamento de mensagem, captação, motion graphics leve, legendas e cortes adaptados a cada canal da empresa.",
@@ -47,6 +50,7 @@ export const services: ServiceBlock[] = [
     slug: "/video-de-treinamento-corporativo",
     title: "Vídeo de treinamento",
     Icon: GraduationCap,
+    cover: "xYb2yPxMcL8",
     para: "RH, qualidade, segurança do trabalho e áreas técnicas que treinam equipes distribuídas em várias unidades.",
     quando: "Quando o mesmo treinamento é repetido presencialmente, quando há alta rotatividade ou quando o procedimento precisa ser padronizado.",
     entrega: "Roteiro didático a partir do procedimento da empresa, gravação em operação, narração, legendas e módulos separados por tema.",
@@ -57,6 +61,7 @@ export const services: ServiceBlock[] = [
     slug: "/video-de-integracao",
     title: "Vídeo de integração",
     Icon: UserPlus,
+    cover: "g5Lvz0ugdyI",
     para: "RH e comunicação interna que recebem novos colaboradores todo mês e querem padronizar o onboarding.",
     quando: "No primeiro dia do novo colaborador, na apresentação da cultura, das normas internas e da estrutura da empresa.",
     entrega: "Vídeo de boas-vindas, tour pelas áreas, mensagem da liderança, versões curtas por assunto e formato pronto para o portal de RH.",
@@ -67,6 +72,7 @@ export const services: ServiceBlock[] = [
     slug: "/depoimentos-em-video",
     title: "Depoimentos em vídeo",
     Icon: MessageSquareQuote,
+    cover: "3oqAVErx48w",
     para: "Times comerciais que precisam de prova real para encurtar a decisão de compra em vendas B2B.",
     quando: "Em propostas, no funil de vendas, em landing pages e quando o cliente pede referências antes de fechar.",
     entrega: "Condução da entrevista, direção para quem não é acostumado a câmera, captação de áudio limpo e cortes de 30s, 60s e versão completa.",
@@ -77,6 +83,7 @@ export const services: ServiceBlock[] = [
     slug: "/filmagem-evento-corporativo-sao-paulo",
     title: "Cobertura de eventos corporativos",
     Icon: CalendarDays,
+    cover: "p-JHaQ8GJ5M",
     para: "Empresas e associações que realizam convenções, fóruns, premiações, SIPAT e confraternizações.",
     quando: "Quando o evento precisa render conteúdo depois: relatório para a diretoria, divulgação da próxima edição e comunicação interna.",
     entrega: "Cobertura durante o evento, entrevistas com participantes, aftermovie, cortes para redes sociais e entrega acelerada.",
@@ -86,6 +93,7 @@ export const services: ServiceBlock[] = [
   {
     title: "Reels corporativos",
     Icon: Smartphone,
+    cover: "4-HGedVzqAA",
     para: "Marketing e comunicação que precisam alimentar LinkedIn e Instagram com constância e padrão profissional.",
     quando: "Em ações recorrentes de marca empregadora, bastidores, lançamentos e presença em eventos.",
     entrega: "Captação vertical, edição dinâmica, legendas queimadas e pacotes com vários cortes gravados na mesma diária.",
@@ -95,6 +103,7 @@ export const services: ServiceBlock[] = [
   {
     title: "Vídeos para clínicas e profissionais liberais",
     Icon: Stethoscope,
+    cover: "0fYFQ9PCQhM",
     para: "Clínicas, hospitais, consultórios e escritórios que precisam transmitir confiança antes do primeiro contato.",
     quando: "Na apresentação da estrutura, na explicação de procedimentos e na construção de autoridade do profissional.",
     entrega: "Captação discreta no ambiente de atendimento, direção de cena para quem não é ator, edição sóbria e versões para site e redes.",
@@ -123,8 +132,19 @@ export function Services() {
           {services.map((s) => (
             <article
               key={s.title}
-              className="flex flex-col rounded-3xl border border-border bg-background/60 p-7 transition hover:border-brand/40"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-background/60 p-7 transition hover:border-brand/40"
             >
+              <div className="relative -mx-7 -mt-7 mb-6 aspect-[16/9] overflow-hidden border-b border-border bg-surface md:aspect-[2/1]">
+                <img
+                  src={`https://i.ytimg.com/vi/${s.cover}/hqdefault.jpg`}
+                  alt={`Capa: ${s.title} — vídeo real produzido por Ale Fotógrafo`}
+                  width={480}
+                  height={270}
+                  loading="lazy"
+                  decoding="async"
+                  className="size-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
+                />
+              </div>
               <div className="flex items-center gap-3">
                 <div className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-brand/40 text-brand">
                   <s.Icon size={20} strokeWidth={1.5} />

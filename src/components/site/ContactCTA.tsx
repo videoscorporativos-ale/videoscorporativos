@@ -61,6 +61,13 @@ export function ContactCTA() {
       utm_term: utm.utm_term ?? null,
       utm_content: utm.utm_content ?? null,
     };
+    const waMsg = `Olá! Sou ${nome}${
+      empresa ? ` (${empresa})` : ""
+    }. Acabei de enviar um pedido pelo site.\n\n${mensagem}`;
+    const url = buildWhatsAppUrl({ location: "contact_form", message: waMsg });
+    // Open the tab synchronously, inside the click, so pop-up blockers allow it.
+    const waWin = typeof window !== "undefined" ? window.open("", "_blank") : null;
+    if (waWin) waWin.opener = null;
     setSending(true);
     try {
       await send({ data: payload });
@@ -71,19 +78,21 @@ export function ContactCTA() {
         utm_term: payload.utm_term,
         utm_content: payload.utm_content,
       });
-      toast.success("Recebemos! Abrindo o WhatsApp para continuar a conversa…");
       form.reset();
       setConsent(false);
-      // Continue the conversation on WhatsApp with context prefilled.
-      const waMsg = `Olá! Sou ${nome}${
-        empresa ? ` (${empresa})` : ""
-      }. Acabei de enviar um pedido pelo site.\n\n${mensagem}`;
-      const url = buildWhatsAppUrl({ location: "contact_form", message: waMsg });
-      if (typeof window !== "undefined") {
-        window.open(url, "_blank", "noopener,noreferrer");
+      if (waWin && !waWin.closed) {
+        waWin.location.href = url;
+        toast.success("Recebemos! Abrimos o WhatsApp para continuar a conversa.");
+      } else {
+        toast.success("Recebemos seu pedido!", {
+          description: "Toque para continuar a conversa no WhatsApp.",
+          duration: 15000,
+          action: { label: "Abrir WhatsApp", onClick: () => window.open(url, "_blank", "noopener,noreferrer") },
+        });
       }
     } catch (err) {
       console.error(err);
+      waWin?.close();
       toast.error("Não foi possível enviar agora. Tente novamente ou fale pelo WhatsApp.");
     } finally {
       setSending(false);

@@ -13,7 +13,6 @@ import { FAQ, faqSchema } from "@/components/site/FAQ";
 import { Services, servicesSchema } from "@/components/site/Services";
 import { Differentials } from "@/components/site/Differentials";
 import { VideosCorporativosSP } from "@/components/site/VideosCorporativosSP";
-import { TiposDeVideo } from "@/components/site/TiposDeVideo";
 import { Segmentos } from "@/components/site/Segmentos";
 import { GOOGLE_RATING, googleReviews } from "@/content/google-reviews";
 import { portfolioItems, hiResThumbFor } from "@/components/site/Portfolio";
@@ -183,7 +182,6 @@ function Index() {
         <Hero />
         <ClientLogos />
         <VideosCorporativosSP />
-        <TiposDeVideo />
         <Services />
         <Portfolio />
         <Segmentos />

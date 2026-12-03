@@ -43,7 +43,7 @@ export function Hero() {
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
             </WhatsAppLink>
             <a
-              href="#tipos-de-video"
+              href="#servicos"
               className="inline-flex items-center gap-2 rounded-full border border-border bg-surface/60 px-6 py-3 text-sm font-medium hover:bg-surface transition"
             >
               Ver tipos de vídeo

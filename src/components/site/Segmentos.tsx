@@ -91,7 +91,7 @@ export function Segmentos() {
           {segmentos.map((s) => (
             <article
               key={s.title}
-              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface/30 p-7 transition hover:border-brand/40"
+              className="group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface/30 p-7 transition-colors duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-brand/40"
             >
 <div className="relative -mx-7 -mt-7 mb-5 aspect-[16/9] overflow-hidden rounded-t-[inherit] border-b border-border bg-surface">
                 <img
@@ -110,7 +110,7 @@ export function Segmentos() {
                   <dt className="text-[11px] font-medium uppercase tracking-[0.2em] text-brand">Desafio</dt>
                   <dd className="mt-1 text-muted-foreground">{s.dor}</dd>
                 </div>
-                <div>
+                <div className="hidden md:block">
                   <dt className="text-[11px] font-medium uppercase tracking-[0.2em] text-brand">Vídeo indicado</dt>
                   <dd className="mt-1 text-muted-foreground">{s.indicado}</dd>
                 </div>
@@ -123,7 +123,7 @@ export function Segmentos() {
                 <WhatsAppLink
                   location={`segmento_${s.title.toLowerCase().replace(/[^a-z]+/g, "_")}`}
                   message={`Olá, sou de ${s.title.toLowerCase()} e quero um orçamento de vídeo corporativo.`}
-                  className="inline-flex rounded-full bg-brand px-5 py-2.5 text-sm font-medium text-brand-foreground transition hover:opacity-90"
+                  className="inline-flex rounded-full bg-brand px-5 py-2.5 text-sm font-medium text-brand-foreground transition-opacity duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:opacity-90"
                 >
                   {s.cta}
                 </WhatsAppLink>

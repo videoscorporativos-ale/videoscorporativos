@@ -6,7 +6,7 @@ import { WhatsAppLink } from "@/components/site/WhatsAppLink";
 
 const TITLE = "Quanto Custa um Vídeo Institucional? Tabela 2026 a partir de R$ 3 mil";
 const DESCRIPTION =
-  "Quanto custa um vídeo institucional em 2026: tabela por duração, o que define o valor e exemplos reais em São Paulo. Orçamento no WhatsApp em até 24h.";
+  "Vídeo institucional em São Paulo custa de R$ 3 mil a R$ 30 mil+. Veja a tabela 2026 por duração, o que muda o preço e peça orçamento no WhatsApp em até 24h.";
 const URL = "https://videoscorporativos.com.br/precos";
 const OG_IMAGE = "https://i.ytimg.com/vi/aOiYST9L8ec/maxresdefault.jpg";
 const UPDATED = "2026-05-15";

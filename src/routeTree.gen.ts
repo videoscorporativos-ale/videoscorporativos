@@ -26,6 +26,7 @@ import { Route as VideoParaClinicasRouteImport } from './routes/video-para-clini
 import { Route as VideoParaEmpresasRouteImport } from './routes/video-para-empresas'
 import { Route as VideoParaFeiraDeNegociosRouteImport } from './routes/video-para-feira-de-negocios'
 import { Route as VideoParaIndustriasRouteImport } from './routes/video-para-industrias'
+import { Route as AdminAssistenteRouteImport } from './routes/admin.assistente'
 import { Route as AdminSeoRouteImport } from './routes/admin.seo'
 import { Route as AutorAlexandreMachadoRouteImport } from './routes/autor.alexandre-machado'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
@@ -34,6 +35,7 @@ import { Route as CasesIndexRouteImport } from './routes/cases.index'
 import { Route as CasesSlugRouteImport } from './routes/cases.$slug'
 import { Route as ClientesIndexRouteImport } from './routes/clientes.index'
 import { Route as ClientesSlugRouteImport } from './routes/clientes.$slug'
+import { Route as ApiPublicAssistantRouteImport } from './routes/api/public/assistant'
 import { Route as ApiPublicSeoMonthlyReportRouteImport } from './routes/api/public/seo.monthly-report'
 import { Route as ApiPublicSeoResubmitSitemapRouteImport } from './routes/api/public/seo.resubmit-sitemap'
 
@@ -128,6 +130,11 @@ const VideoParaIndustriasRoute = VideoParaIndustriasRouteImport.update({
   path: '/video-para-industrias',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminAssistenteRoute = AdminAssistenteRouteImport.update({
+  id: '/admin/assistente',
+  path: '/admin/assistente',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AdminSeoRoute = AdminSeoRouteImport.update({
   id: '/admin/seo',
   path: '/admin/seo',
@@ -168,6 +175,11 @@ const ClientesSlugRoute = ClientesSlugRouteImport.update({
   path: '/clientes/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicAssistantRoute = ApiPublicAssistantRouteImport.update({
+  id: '/api/public/assistant',
+  path: '/api/public/assistant',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicSeoMonthlyReportRoute =
   ApiPublicSeoMonthlyReportRouteImport.update({
     id: '/api/public/seo/monthly-report',
@@ -199,6 +211,7 @@ export interface FileRoutesByFullPath {
   '/video-para-empresas': typeof VideoParaEmpresasRoute
   '/video-para-feira-de-negocios': typeof VideoParaFeiraDeNegociosRoute
   '/video-para-industrias': typeof VideoParaIndustriasRoute
+  '/admin/assistente': typeof AdminAssistenteRoute
   '/admin/seo': typeof AdminSeoRoute
   '/autor/alexandre-machado': typeof AutorAlexandreMachadoRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -207,6 +220,7 @@ export interface FileRoutesByFullPath {
   '/blog/': typeof BlogIndexRoute
   '/cases/': typeof CasesIndexRoute
   '/clientes/': typeof ClientesIndexRoute
+  '/api/public/assistant': typeof ApiPublicAssistantRoute
   '/api/public/seo/monthly-report': typeof ApiPublicSeoMonthlyReportRoute
   '/api/public/seo/resubmit-sitemap': typeof ApiPublicSeoResubmitSitemapRoute
 }
@@ -228,6 +242,7 @@ export interface FileRoutesByTo {
   '/video-para-empresas': typeof VideoParaEmpresasRoute
   '/video-para-feira-de-negocios': typeof VideoParaFeiraDeNegociosRoute
   '/video-para-industrias': typeof VideoParaIndustriasRoute
+  '/admin/assistente': typeof AdminAssistenteRoute
   '/admin/seo': typeof AdminSeoRoute
   '/autor/alexandre-machado': typeof AutorAlexandreMachadoRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -236,6 +251,7 @@ export interface FileRoutesByTo {
   '/blog': typeof BlogIndexRoute
   '/cases': typeof CasesIndexRoute
   '/clientes': typeof ClientesIndexRoute
+  '/api/public/assistant': typeof ApiPublicAssistantRoute
   '/api/public/seo/monthly-report': typeof ApiPublicSeoMonthlyReportRoute
   '/api/public/seo/resubmit-sitemap': typeof ApiPublicSeoResubmitSitemapRoute
 }
@@ -258,6 +274,7 @@ export interface FileRoutesById {
   '/video-para-empresas': typeof VideoParaEmpresasRoute
   '/video-para-feira-de-negocios': typeof VideoParaFeiraDeNegociosRoute
   '/video-para-industrias': typeof VideoParaIndustriasRoute
+  '/admin/assistente': typeof AdminAssistenteRoute
   '/admin/seo': typeof AdminSeoRoute
   '/autor/alexandre-machado': typeof AutorAlexandreMachadoRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -266,6 +283,7 @@ export interface FileRoutesById {
   '/blog/': typeof BlogIndexRoute
   '/cases/': typeof CasesIndexRoute
   '/clientes/': typeof ClientesIndexRoute
+  '/api/public/assistant': typeof ApiPublicAssistantRoute
   '/api/public/seo/monthly-report': typeof ApiPublicSeoMonthlyReportRoute
   '/api/public/seo/resubmit-sitemap': typeof ApiPublicSeoResubmitSitemapRoute
 }
@@ -289,6 +307,7 @@ export interface FileRouteTypes {
     | '/video-para-empresas'
     | '/video-para-feira-de-negocios'
     | '/video-para-industrias'
+    | '/admin/assistente'
     | '/admin/seo'
     | '/autor/alexandre-machado'
     | '/blog/$slug'
@@ -297,6 +316,7 @@ export interface FileRouteTypes {
     | '/blog/'
     | '/cases/'
     | '/clientes/'
+    | '/api/public/assistant'
     | '/api/public/seo/monthly-report'
     | '/api/public/seo/resubmit-sitemap'
   fileRoutesByTo: FileRoutesByTo
@@ -318,6 +338,7 @@ export interface FileRouteTypes {
     | '/video-para-empresas'
     | '/video-para-feira-de-negocios'
     | '/video-para-industrias'
+    | '/admin/assistente'
     | '/admin/seo'
     | '/autor/alexandre-machado'
     | '/blog/$slug'
@@ -326,6 +347,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/cases'
     | '/clientes'
+    | '/api/public/assistant'
     | '/api/public/seo/monthly-report'
     | '/api/public/seo/resubmit-sitemap'
   id:
@@ -347,6 +369,7 @@ export interface FileRouteTypes {
     | '/video-para-empresas'
     | '/video-para-feira-de-negocios'
     | '/video-para-industrias'
+    | '/admin/assistente'
     | '/admin/seo'
     | '/autor/alexandre-machado'
     | '/blog/$slug'
@@ -355,6 +378,7 @@ export interface FileRouteTypes {
     | '/blog/'
     | '/cases/'
     | '/clientes/'
+    | '/api/public/assistant'
     | '/api/public/seo/monthly-report'
     | '/api/public/seo/resubmit-sitemap'
   fileRoutesById: FileRoutesById
@@ -377,6 +401,7 @@ export interface RootRouteChildren {
   VideoParaEmpresasRoute: typeof VideoParaEmpresasRoute
   VideoParaFeiraDeNegociosRoute: typeof VideoParaFeiraDeNegociosRoute
   VideoParaIndustriasRoute: typeof VideoParaIndustriasRoute
+  AdminAssistenteRoute: typeof AdminAssistenteRoute
   AdminSeoRoute: typeof AdminSeoRoute
   AutorAlexandreMachadoRoute: typeof AutorAlexandreMachadoRoute
   BlogSlugRoute: typeof BlogSlugRoute
@@ -385,6 +410,7 @@ export interface RootRouteChildren {
   BlogIndexRoute: typeof BlogIndexRoute
   CasesIndexRoute: typeof CasesIndexRoute
   ClientesIndexRoute: typeof ClientesIndexRoute
+  ApiPublicAssistantRoute: typeof ApiPublicAssistantRoute
   ApiPublicSeoMonthlyReportRoute: typeof ApiPublicSeoMonthlyReportRoute
   ApiPublicSeoResubmitSitemapRoute: typeof ApiPublicSeoResubmitSitemapRoute
 }
@@ -510,6 +536,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VideoParaIndustriasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/assistente': {
+      id: '/admin/assistente'
+      path: '/admin/assistente'
+      fullPath: '/admin/assistente'
+      preLoaderRoute: typeof AdminAssistenteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/admin/seo': {
       id: '/admin/seo'
       path: '/admin/seo'
@@ -566,6 +599,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClientesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/assistant': {
+      id: '/api/public/assistant'
+      path: '/api/public/assistant'
+      fullPath: '/api/public/assistant'
+      preLoaderRoute: typeof ApiPublicAssistantRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/seo/monthly-report': {
       id: '/api/public/seo/monthly-report'
       path: '/api/public/seo/monthly-report'
@@ -602,6 +642,7 @@ const rootRouteChildren: RootRouteChildren = {
   VideoParaEmpresasRoute: VideoParaEmpresasRoute,
   VideoParaFeiraDeNegociosRoute: VideoParaFeiraDeNegociosRoute,
   VideoParaIndustriasRoute: VideoParaIndustriasRoute,
+  AdminAssistenteRoute: AdminAssistenteRoute,
   AdminSeoRoute: AdminSeoRoute,
   AutorAlexandreMachadoRoute: AutorAlexandreMachadoRoute,
   BlogSlugRoute: BlogSlugRoute,
@@ -610,6 +651,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogIndexRoute: BlogIndexRoute,
   CasesIndexRoute: CasesIndexRoute,
   ClientesIndexRoute: ClientesIndexRoute,
+  ApiPublicAssistantRoute: ApiPublicAssistantRoute,
   ApiPublicSeoMonthlyReportRoute: ApiPublicSeoMonthlyReportRoute,
   ApiPublicSeoResubmitSitemapRoute: ApiPublicSeoResubmitSitemapRoute,
 }

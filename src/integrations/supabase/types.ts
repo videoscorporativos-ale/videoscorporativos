@@ -14,6 +14,70 @@ export type Database = {
   }
   public: {
     Tables: {
+      assistant_conversations: {
+        Row: {
+          created_at: string
+          id: string
+          landing_path: string | null
+          lead_submitted: boolean
+          message_count: number
+          updated_at: string
+          visitor_token: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          landing_path?: string | null
+          lead_submitted?: boolean
+          message_count?: number
+          updated_at?: string
+          visitor_token: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          landing_path?: string | null
+          lead_submitted?: boolean
+          message_count?: number
+          updated_at?: string
+          visitor_token?: string
+        }
+        Relationships: []
+      }
+      assistant_messages: {
+        Row: {
+          content: string
+          conversation_id: string
+          created_at: string
+          id: string
+          role: string
+        }
+        ComputedFields: never
+        Insert: {
+          content: string
+          conversation_id: string
+          created_at?: string
+          id?: string
+          role: string
+        }
+        Update: {
+          content?: string
+          conversation_id?: string
+          created_at?: string
+          id?: string
+          role?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "assistant_messages_conversation_id_fkey"
+            columns: ["conversation_id"]
+            isOneToOne: false
+            referencedRelation: "assistant_conversations"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       contact_submissions: {
         Row: {
           consent_at: string | null
@@ -26,6 +90,7 @@ export type Database = {
           mensagem: string
           nome: string
           referrer: string | null
+          source: string | null
           utm_campaign: string | null
           utm_content: string | null
           utm_medium: string | null
@@ -33,6 +98,7 @@ export type Database = {
           utm_term: string | null
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           consent_at?: string | null
           created_at?: string
@@ -44,6 +110,7 @@ export type Database = {
           mensagem: string
           nome: string
           referrer?: string | null
+          source?: string | null
           utm_campaign?: string | null
           utm_content?: string | null
           utm_medium?: string | null
@@ -62,6 +129,7 @@ export type Database = {
           mensagem?: string
           nome?: string
           referrer?: string | null
+          source?: string | null
           utm_campaign?: string | null
           utm_content?: string | null
           utm_medium?: string | null
@@ -75,32 +143,33 @@ export type Database = {
         Row: {
           created_at: string
           id: string
-          pages: Json
+          pages: NonNullable<Json>
           period_end: string
           period_start: string
-          queries: Json
+          queries: NonNullable<Json>
           source: string
-          totals: Json
+          totals: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
-          pages?: Json
+          pages?: NonNullable<Json>
           period_end: string
           period_start: string
-          queries?: Json
+          queries?: NonNullable<Json>
           source?: string
-          totals?: Json
+          totals?: NonNullable<Json>
         }
         Update: {
           created_at?: string
           id?: string
-          pages?: Json
+          pages?: NonNullable<Json>
           period_end?: string
           period_start?: string
-          queries?: Json
+          queries?: NonNullable<Json>
           source?: string
-          totals?: Json
+          totals?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -113,6 +182,7 @@ export type Database = {
           source: string
           status: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -145,6 +215,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string

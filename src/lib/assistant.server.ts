@@ -16,10 +16,11 @@ export async function loadMessages(conversationId: string, limit = 40) {
     .from("assistant_messages")
     .select("role, content, created_at")
     .eq("conversation_id", conversationId)
-    .order("created_at", { ascending: true })
+    .order("created_at", { ascending: false })
     .limit(limit);
   if (error) throw new Error(error.message);
-  return (data ?? []).map((m) => ({
+  // Limit the newest rows first, then restore chronological order for every caller.
+  return (data ?? []).reverse().map((m) => ({
     role: m.role === "assistant" ? ("assistant" as const) : ("user" as const),
     content: m.content,
   }));

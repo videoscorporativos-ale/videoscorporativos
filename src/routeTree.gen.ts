@@ -35,6 +35,7 @@ import { Route as CasesIndexRouteImport } from './routes/cases.index'
 import { Route as CasesSlugRouteImport } from './routes/cases.$slug'
 import { Route as ClientesIndexRouteImport } from './routes/clientes.index'
 import { Route as ClientesSlugRouteImport } from './routes/clientes.$slug'
+import { Route as Feiras2027SlugRouteImport } from './routes/feiras-2027.$slug'
 import { Route as ApiPublicAssistantRouteImport } from './routes/api/public/assistant'
 import { Route as ApiPublicSeoMonthlyReportRouteImport } from './routes/api/public/seo.monthly-report'
 import { Route as ApiPublicSeoResubmitSitemapRouteImport } from './routes/api/public/seo.resubmit-sitemap'
@@ -175,6 +176,11 @@ const ClientesSlugRoute = ClientesSlugRouteImport.update({
   path: '/clientes/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Feiras2027SlugRoute = Feiras2027SlugRouteImport.update({
+  id: '/feiras-2027/$slug',
+  path: '/feiras-2027/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicAssistantRoute = ApiPublicAssistantRouteImport.update({
   id: '/api/public/assistant',
   path: '/api/public/assistant',
@@ -217,6 +223,7 @@ export interface FileRoutesByFullPath {
   '/blog/$slug': typeof BlogSlugRoute
   '/cases/$slug': typeof CasesSlugRoute
   '/clientes/$slug': typeof ClientesSlugRoute
+  '/feiras-2027/$slug': typeof Feiras2027SlugRoute
   '/blog/': typeof BlogIndexRoute
   '/cases/': typeof CasesIndexRoute
   '/clientes/': typeof ClientesIndexRoute
@@ -248,6 +255,7 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/cases/$slug': typeof CasesSlugRoute
   '/clientes/$slug': typeof ClientesSlugRoute
+  '/feiras-2027/$slug': typeof Feiras2027SlugRoute
   '/blog': typeof BlogIndexRoute
   '/cases': typeof CasesIndexRoute
   '/clientes': typeof ClientesIndexRoute
@@ -280,6 +288,7 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/cases/$slug': typeof CasesSlugRoute
   '/clientes/$slug': typeof ClientesSlugRoute
+  '/feiras-2027/$slug': typeof Feiras2027SlugRoute
   '/blog/': typeof BlogIndexRoute
   '/cases/': typeof CasesIndexRoute
   '/clientes/': typeof ClientesIndexRoute
@@ -313,6 +322,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/cases/$slug'
     | '/clientes/$slug'
+    | '/feiras-2027/$slug'
     | '/blog/'
     | '/cases/'
     | '/clientes/'
@@ -344,6 +354,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/cases/$slug'
     | '/clientes/$slug'
+    | '/feiras-2027/$slug'
     | '/blog'
     | '/cases'
     | '/clientes'
@@ -375,6 +386,7 @@ export interface FileRouteTypes {
     | '/blog/$slug'
     | '/cases/$slug'
     | '/clientes/$slug'
+    | '/feiras-2027/$slug'
     | '/blog/'
     | '/cases/'
     | '/clientes/'
@@ -407,6 +419,7 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   CasesSlugRoute: typeof CasesSlugRoute
   ClientesSlugRoute: typeof ClientesSlugRoute
+  Feiras2027SlugRoute: typeof Feiras2027SlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
   CasesIndexRoute: typeof CasesIndexRoute
   ClientesIndexRoute: typeof ClientesIndexRoute
@@ -599,6 +612,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClientesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/feiras-2027/$slug': {
+      id: '/feiras-2027/$slug'
+      path: '/feiras-2027/$slug'
+      fullPath: '/feiras-2027/$slug'
+      preLoaderRoute: typeof Feiras2027SlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/assistant': {
       id: '/api/public/assistant'
       path: '/api/public/assistant'
@@ -648,6 +668,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   CasesSlugRoute: CasesSlugRoute,
   ClientesSlugRoute: ClientesSlugRoute,
+  Feiras2027SlugRoute: Feiras2027SlugRoute,
   BlogIndexRoute: BlogIndexRoute,
   CasesIndexRoute: CasesIndexRoute,
   ClientesIndexRoute: ClientesIndexRoute,

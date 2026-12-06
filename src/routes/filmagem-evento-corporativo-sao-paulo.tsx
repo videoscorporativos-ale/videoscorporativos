@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
 import { WhatsAppLink } from "@/components/site/WhatsAppLink";
+import { FEIRAS_2027 } from "@/content/feiras-2027";
 
 const SITE = "https://videoscorporativos.com.br";
 const URL = `${SITE}/filmagem-evento-corporativo-sao-paulo`;
@@ -15,6 +16,7 @@ const faqs = [
   { q: "Quanto custa filmar um evento corporativo em São Paulo?", a: "Faixas de 2026: R$ 4.000 a R$ 15.000 dependendo da duração, número de câmeras, entrega (só bruto, resumo curto ou aftermovie) e prazo. Convenções de mais de um dia sobem proporcionalmente." },
   { q: "Quantas câmeras vão para o evento?", a: "Depende do formato: mesa redonda ou palestra normalmente com 2 câmeras; convenções e lançamentos com palco, 3 a 5. Áudio direto da mesa técnica sempre." },
   { q: "Qual o prazo de entrega do aftermovie?", a: "Aftermovie curto (60-90s) sai em 5 a 10 dias úteis. Vídeo completo (2-4 min) em 15 a 20 dias. Teasers para redes sociais podem ser entregues no dia seguinte." },
+  { q: "Como escolher uma empresa de vídeos para eventos em São Paulo?", a: "Peça cases de eventos parecidos com o seu, confirme quantas câmeras e quem cuida do áudio, o prazo do aftermovie por escrito e se o orçamento já inclui edição e cortes para redes sociais." },
   { q: "Filmam eventos híbridos e transmissão ao vivo?", a: "Sim. Fazemos captação, streaming ao vivo (YouTube, LinkedIn, RTMP privado) e gravação em multicam para edição posterior." },
 ];
 
@@ -103,6 +105,39 @@ function Page() {
             <ul className="grid grid-cols-2 gap-2 text-sm">
               {["Convenções de vendas", "Lançamentos de produto", "Congressos e fóruns", "Feiras de negócios", "Palestras e keynotes", "Premiações e galas", "Aniversários de empresa", "Confraternizações", "Eventos híbridos e streaming"].map((t) => (
                 <li key={t} className="rounded-lg border border-border bg-surface/40 px-3 py-2">{t}</li>
+              ))}
+            </ul>
+          </Section>
+
+          <Section title="Empresa de vídeos para eventos: o que muda na contratação">
+            <p className="text-muted-foreground leading-relaxed">
+              Contratar uma empresa de vídeos para eventos é contratar previsibilidade: equipe que
+              conhece o roteiro do palco, áudio direto da mesa e um prazo de entrega que não depende de
+              sorte. Antes do evento, alinhamos com sua produção os momentos-chave, as entrevistas e os
+              formatos de saída (aftermovie, palestras completas e cortes verticais).
+            </p>
+            <ul className="mt-6 grid gap-2 sm:grid-cols-2 text-sm">
+              {["Briefing e roteiro de captação antes do evento", "Equipe multicam com áudio da mesa técnica", "Teaser para redes no dia seguinte", "Aftermovie e palestras editadas com prazo fixo"].map((t) => (
+                <li key={t} className="rounded-lg border border-border bg-surface/40 px-3 py-2">{t}</li>
+              ))}
+            </ul>
+            <p className="mt-6 text-sm text-muted-foreground">
+              Veja{" "}
+              <Link to="/cases" search={{ segmento: "eventos" }} className="text-brand underline-offset-4 hover:underline">aftermovies de eventos</Link>{" "}
+              e{" "}
+              <Link to="/avaliacoes" className="text-brand underline-offset-4 hover:underline">avaliações de clientes</Link>.
+            </p>
+          </Section>
+
+          <Section title="Feiras de 2027 em São Paulo">
+            <ul className="space-y-2">
+              {FEIRAS_2027.map((f) => (
+                <li key={f.slug}>
+                  <Link to="/feiras-2027/$slug" params={{ slug: f.slug }} className="text-brand underline-offset-4 hover:underline">
+                    Filmagem na {f.name}
+                  </Link>{" "}
+                  <span className="text-muted-foreground">· {f.dates}, {f.venue}</span>
+                </li>
               ))}
             </ul>
           </Section>

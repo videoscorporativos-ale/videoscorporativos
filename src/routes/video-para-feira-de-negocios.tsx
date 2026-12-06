@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { WhatsAppFloat } from "@/components/site/WhatsAppFloat";
 import { WhatsAppLink } from "@/components/site/WhatsAppLink";
+import { FEIRAS_2027 } from "@/content/feiras-2027";
 
 const SITE = "https://videoscorporativos.com.br";
 const URL = `${SITE}/video-para-feira-de-negocios`;
@@ -94,6 +95,17 @@ function Page() {
               Orçar cobertura da feira
             </WhatsAppLink>
           </div>
+
+          <Section title="Feiras de 2027 que filmamos em São Paulo">
+            <ul className="space-y-2">
+              {FEIRAS_2027.map((f) => (
+                <li key={f.slug}>
+                  <Link to="/feiras-2027/$slug" params={{ slug: f.slug }} className="text-brand underline-offset-4 hover:underline">{f.name}</Link>{" "}
+                  <span className="text-muted-foreground">· {f.dates}, {f.venue}</span>
+                </li>
+              ))}
+            </ul>
+          </Section>
 
           <Section title="Perguntas frequentes">
             <div className="space-y-6">

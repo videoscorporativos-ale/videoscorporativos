@@ -1,3 +1,4 @@
+import { FEIRAS_2027 } from "@/content/feiras-2027";
 import { clients } from "@/content/clients";
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
@@ -28,6 +29,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/video-corporativo-sao-paulo", changefreq: "monthly", priority: "0.9" },
           { path: "/filmagem-evento-corporativo-sao-paulo", changefreq: "monthly", priority: "0.9" },
           { path: "/video-para-feira-de-negocios", changefreq: "monthly", priority: "0.9" },
+          ...FEIRAS_2027.map((f) => ({ path: `/feiras-2027/${f.slug}`, changefreq: "monthly" as const, priority: "0.8" })),
           { path: "/video-de-treinamento-corporativo", changefreq: "monthly", priority: "0.9" },
           { path: "/video-de-integracao", changefreq: "monthly", priority: "0.9" },
           { path: "/depoimentos-em-video", changefreq: "monthly", priority: "0.9" },
